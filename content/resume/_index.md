@@ -7,6 +7,6 @@ This is  my resume.
 
 ---
 
-- [View PDF](/files/Resume_FL_20260820.pdf) (Last Updated: August 20, 2026)
+- [View PDF](/files/Resume_FL.pdf) (Last Updated: Sept 23, 2026)
 
 ---
